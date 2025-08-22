@@ -1,0 +1,2 @@
+
+This folder is for storing project assets like images, fonts, etc.
